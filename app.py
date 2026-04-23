@@ -44,7 +44,7 @@ HISTORY_FILE = CONFIG_DIR / "history.json"
 DEFAULT_CONFIG = {
     "api_endpoint": "https://api.xiaomimimo.com/v1/chat/completions",
     "api_key": "",
-    "model": "mimo-v2-audio-tts",
+    "model": "mimo-v2.5-audio-tts",
     "default_style": "",
     "output_dir": str(Path.home() / "Documents" / "MiMoTTS"),
     "sample_rate": 24000,
