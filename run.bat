@@ -1,8 +1,9 @@
 @echo off
-REM MiMo TTS Studio · 快速启动
+chcp 65001 >nul 2>&1
+title MiMo TTS Studio
 python app.py
 if errorlevel 1 (
     echo.
-    echo 启动失败，请先安装依赖: pip install -r requirements.txt
+    echo [ERROR] Failed to start. Run: pip install -r requirements.txt
     pause
 )
